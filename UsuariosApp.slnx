@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Itens de Solução/">
+    <File Path="docker-compose.yml" />
+  </Folder>
+  <Project Path="UsuarioApp.API/UsuarioApp.API.csproj" Id="0b27eeb4-7cfd-4f2e-9a9d-b2d95c8a2281" />
+  <Project Path="UsuariosApp.CONSOLE/UsuariosApp.APPLICATION.csproj" />
+  <Project Path="UsuariosApp.DOMAIN/UsuariosApp.DOMAIN.csproj" />
+  <Project Path="UsuariosApp.Infra.Data/UsuariosApp.Infra.Data.csproj" Id="7c3f8d09-4a18-4c48-aa8f-a6c75f2da4f5" />
+</Solution>
